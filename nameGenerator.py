@@ -40,8 +40,6 @@ def generate_Name():
         letters.append(letter)
         current = next_id
 
-torch.manual_seed(42) #42 can be a different number for a different repeatable batch
-
 min_length = 4
 printed = 0
 
